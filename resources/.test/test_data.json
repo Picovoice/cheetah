@@ -67,7 +67,7 @@
                     "cheetah_params_de.pv"
                 ],
                 "audio_file": "test_de_norm.wav",
-                "transcript": "Meine Lieblingszahl ist 268.",
+                "transcript": "Schon nach 10 Metern hat man 2 Atmosphären auf sich lastend.",
                 "punctuations": ["."],
                 "normalization": true,
                 "error_rate": 0.25,
@@ -79,7 +79,7 @@
                     "cheetah_params_fr.pv"
                 ],
                 "audio_file": "test_fr.wav",
-                "transcript": "Les deux autres sont situés au bord de la mer jaune.",
+                "transcript": "Les deux autres sont situées au bord de la mer Jaune.",
                 "punctuations": ["."],
                 "normalization": false,
                 "error_rate": 0.025,
@@ -94,7 +94,7 @@
                 "transcript": "Mon chiffre préféré est 3061.",
                 "punctuations": ["."],
                 "normalization": true,
-                "error_rate": 0.25,
+                "error_rate": 0.025,
                 "mismatched_words": 1
             },
             {
@@ -199,7 +199,7 @@
                     "cheetah_params_zh.pv"
                 ],
                 "audio_file": "test_zh.wav",
-                "transcript": "中华民国与拉脱维亚关系是指中华民国与拉脱维亚共和国之间的关系。",
+                "transcript": "明朝第一位内阁首辅。",
                 "punctuations": ["。"],
                 "normalization": false,
                 "error_rate": 0.1,
@@ -211,11 +211,11 @@
                     "cheetah_params_zh.pv"
                 ],
                 "audio_file": "test_zh_norm.wav",
-                "transcript": "我一天算20块给你好不好？",
-                "punctuations": ["？"],
+                "transcript": "买了30几个干贝干货。",
+                "punctuations": ["。"],
                 "normalization": true,
                 "error_rate": 0.1,
-                "mismatched_words": 3
+                "mismatched_words": 2
             }
         ]
     }

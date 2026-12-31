@@ -1,2 +1,2 @@
-pvcheetah==4.3.0
+pvcheetah==5.0.0
 pvrecorder==1.2.4

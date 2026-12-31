@@ -4,7 +4,7 @@
   "private": true,
   "description": "Cheetah React demo (made with Create React App)",
   "dependencies": {
-    "@picovoice/cheetah-react": "4.3.0",
+    "@picovoice/cheetah-react": "5.0.0",
     "@picovoice/web-voice-processor": "~4.0.10",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

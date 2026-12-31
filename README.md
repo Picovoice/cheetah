@@ -756,6 +756,10 @@ function App(props) {
 
 ## Releases
 
+### v5.0.0 - Dec 31st, 2026
+
+- Bugfixes
+
 ### v4.3.0 - Nov 4th, 2026
 
 - Added language support for Mandarin
