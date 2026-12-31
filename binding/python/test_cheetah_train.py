@@ -23,9 +23,6 @@ class CheetahTrainTestCase(unittest.TestCase):
 
     ACCESS_KEY = sys.argv[1]
 
-    # ************** REMOVE AFTER RELEASE ********************
-    @unittest.skip("")
-    # ********************************************************
     def test_train_model(self):
         relative_path = '../..'
 
