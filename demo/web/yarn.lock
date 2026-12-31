@@ -101,10 +101,10 @@
   resolved "https://registry.yarnpkg.com/@humanwhocodes/retry/-/retry-0.4.3.tgz#c2b9d2e374ee62c586d3adbea87199b1d7a7a6ba"
   integrity sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==
 
-"@picovoice/cheetah-web@4.3.0":
-  version "4.3.0"
-  resolved "https://registry.yarnpkg.com/@picovoice/cheetah-web/-/cheetah-web-4.3.0.tgz#86ab7927fcbc8c25b396a8c7493e80e0aecd81cc"
-  integrity sha512-L7XsxpOSihyMXvLzXv9ZkcVB4/T4qXmwXhvOiggyqp5ozl8IaMOsdx3MkF3qW3AHs1VSkLSzh6RwFOrEIhzTTw==
+"@picovoice/cheetah-web@5.0.0":
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/cheetah-web/-/cheetah-web-5.0.0.tgz#961b68279b0529cea14911de35b23fece429f33a"
+  integrity sha512-CJjxKw+YYxs+EHDL9Z1l7FZR96YlJyeQsa91XY/j0zaY8CkdDqUOr2y++DNmuRQSxCFbT52f3vSecgofd2ZwYg==
   dependencies:
     "@picovoice/web-utils" "=1.4.8"
     yaml "^2.9.0"
