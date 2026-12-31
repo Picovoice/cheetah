@@ -17,6 +17,7 @@ class CheetahTrainTests: XCTestCase {
     let accessKey: String = "{TESTING_ACCESS_KEY_HERE}"
 
     func testTrainModel() throws {
+        // REMOVE AFTER RELEASE
         throw XCTSkip("Skipping test")
 
         let fileManager = FileManager.default
