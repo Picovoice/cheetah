@@ -1656,17 +1656,17 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@picovoice/cheetah-react@4.3.0":
-  version "4.3.0"
-  resolved "https://registry.yarnpkg.com/@picovoice/cheetah-react/-/cheetah-react-4.3.0.tgz#10c3e5baf595dcd60f03599a2e2a6ee4b9e0e9f2"
-  integrity sha512-wRs1CrF6hqxooe85feT54LqzusySWVafKEVSvCPszxHjFJL+jtR6qRKa1Iz/06aZxDo1l66BoSgGSygzbovJJg==
+"@picovoice/cheetah-react@5.0.0":
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/cheetah-react/-/cheetah-react-5.0.0.tgz#6a15ee8edfbc481ef9d8bef741f9682c94ac2ad3"
+  integrity sha512-H6khe/TerLpSEG3gyH1HoIRSvC66BHwnkMNHtFtZyxy75fTYEmSup0keLv+DZl+F4pQtUjfJ074irujbiURruQ==
   dependencies:
-    "@picovoice/cheetah-web" "4.3.0"
+    "@picovoice/cheetah-web" "5.0.0"
 
-"@picovoice/cheetah-web@4.3.0":
-  version "4.3.0"
-  resolved "https://registry.yarnpkg.com/@picovoice/cheetah-web/-/cheetah-web-4.3.0.tgz#86ab7927fcbc8c25b396a8c7493e80e0aecd81cc"
-  integrity sha512-L7XsxpOSihyMXvLzXv9ZkcVB4/T4qXmwXhvOiggyqp5ozl8IaMOsdx3MkF3qW3AHs1VSkLSzh6RwFOrEIhzTTw==
+"@picovoice/cheetah-web@5.0.0":
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/cheetah-web/-/cheetah-web-5.0.0.tgz#961b68279b0529cea14911de35b23fece429f33a"
+  integrity sha512-CJjxKw+YYxs+EHDL9Z1l7FZR96YlJyeQsa91XY/j0zaY8CkdDqUOr2y++DNmuRQSxCFbT52f3vSecgofd2ZwYg==
   dependencies:
     "@picovoice/web-utils" "=1.4.8"
     yaml "^2.9.0"
@@ -3047,14 +3047,7 @@ brace-expansion@^1.1.7:
     balanced-match "^1.0.0"
     concat-map "0.0.1"
 
-brace-expansion@^2.0.1:
-  version "2.1.8"
-  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-2.1.8.tgz#b4cf1e18069418e97732d5f30b39bb321c41bd9b"
-  integrity sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig==
-  dependencies:
-    balanced-match "^1.0.0"
-
-brace-expansion@^2.0.2:
+brace-expansion@^2.0.1, brace-expansion@^2.0.2:
   version "2.1.8"
   resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-2.1.8.tgz#b4cf1e18069418e97732d5f30b39bb321c41bd9b"
   integrity sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig==
