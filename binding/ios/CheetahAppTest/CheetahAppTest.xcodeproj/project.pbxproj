@@ -3,16 +3,14 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 55;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		072F6D492D02533000E29DF3 /* test_resources in Resources */ = {isa = PBXBuildFile; fileRef = 072F6D482D02533000E29DF3 /* test_resources */; };
 		0773680C2FFEBD7100C6EE61 /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 0773680B2FFEBD7100C6EE61 /* Cheetah */; };
-		0789F18D2FE5EAD3006EEA53 /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 0789F18C2FE5EAD3006EEA53 /* Cheetah */; };
 		0789F1902FE5EC20006EEA53 /* CheetahTrainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0789F18E2FE5EC20006EEA53 /* CheetahTrainTests.swift */; };
 		07B4E8462FB39288005F31B0 /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 07B4E8452FB39288005F31B0 /* Cheetah */; };
-		07B4E84F2FB39EE5005F31B0 /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 07B4E84E2FB39EE5005F31B0 /* Cheetah */; };
 		07B9F3042FFDC19300E23A27 /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 07B9F3032FFDC19300E23A27 /* Cheetah */; };
 		1E00655827CFF7EB006FF6E9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00655727CFF7EB006FF6E9 /* AppDelegate.swift */; };
 		1E00655C27CFF7EB006FF6E9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00655B27CFF7EB006FF6E9 /* ViewController.swift */; };
@@ -23,9 +21,9 @@
 		1E5B7B332800F75900F8BDDB /* PerformanceTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E5B7B322800F75900F8BDDB /* PerformanceTest.swift */; };
 		1E5B7B362800F77300F8BDDB /* test_en.wav in Resources */ = {isa = PBXBuildFile; fileRef = 1E5B7B352800F77300F8BDDB /* test_en.wav */; };
 		1E5B7B382800F7AA00F8BDDB /* cheetah_params.pv in Resources */ = {isa = PBXBuildFile; fileRef = 1E5B7B372800F7AA00F8BDDB /* cheetah_params.pv */; };
-		1E6B53E630E5D5B100821F4F /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 1E6B53E530E5D5B100821F4F /* Cheetah */; };
-		1E6B53E830E5D5CA00821F4F /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 1E6B53E730E5D5CA00821F4F /* Cheetah */; };
-		1E6B53EA30E5D5CE00821F4F /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 1E6B53E930E5D5CE00821F4F /* Cheetah */; };
+		1E6B53F030E6D47F00821F4F /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 1E6B53EF30E6D47F00821F4F /* Cheetah */; };
+		1E6B53F230E6D48500821F4F /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 1E6B53F130E6D48500821F4F /* Cheetah */; };
+		1E6B53F430E6D48900821F4F /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 1E6B53F330E6D48900821F4F /* Cheetah */; };
 		5A1C386D2EE8DA7900FEF522 /* Cheetah in Frameworks */ = {isa = PBXBuildFile; productRef = 5A1C386C2EE8DA7900FEF522 /* Cheetah */; };
 		D23A4B5C0E110877F4A85325 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
 /* End PBXBuildFile section */
@@ -86,12 +84,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1E6B53E630E5D5B100821F4F /* Cheetah in Frameworks */,
-				07B4E84F2FB39EE5005F31B0 /* Cheetah in Frameworks */,
-				0789F18D2FE5EAD3006EEA53 /* Cheetah in Frameworks */,
 				07B4E8462FB39288005F31B0 /* Cheetah in Frameworks */,
 				0773680C2FFEBD7100C6EE61 /* Cheetah in Frameworks */,
 				07B9F3042FFDC19300E23A27 /* Cheetah in Frameworks */,
+				1E6B53F030E6D47F00821F4F /* Cheetah in Frameworks */,
 				5A1C386D2EE8DA7900FEF522 /* Cheetah in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -101,7 +97,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D23A4B5C0E110877F4A85325 /* (null) in Frameworks */,
-				1E6B53E830E5D5CA00821F4F /* Cheetah in Frameworks */,
+				1E6B53F230E6D48500821F4F /* Cheetah in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -109,7 +105,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1E6B53EA30E5D5CE00821F4F /* Cheetah in Frameworks */,
+				1E6B53F430E6D48900821F4F /* Cheetah in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -314,7 +310,7 @@
 			);
 			mainGroup = 1E00654B27CFF7EB006FF6E9;
 			packageReferences = (
-				1E6B53E430E5D5B100821F4F /* XCLocalSwiftPackageReference "../../../../cheetah" */,
+				1E6B53EE30E6D47F00821F4F /* XCRemoteSwiftPackageReference "cheetah" */,
 			);
 			productRefGroup = 1E00655527CFF7EB006FF6E9 /* Products */;
 			projectDirPath = "";
@@ -723,13 +719,6 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		1E6B53E430E5D5B100821F4F /* XCLocalSwiftPackageReference "../../../../cheetah" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../../../cheetah;
-		};
-/* End XCLocalSwiftPackageReference section */
-
 /* Begin XCRemoteSwiftPackageReference section */
 		0773680A2FFEBD7100C6EE61 /* XCRemoteSwiftPackageReference "cheetah" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -739,12 +728,12 @@
 				version = 4.1.2;
 			};
 		};
-		07B4E84D2FB39EE5005F31B0 /* XCRemoteSwiftPackageReference "cheetah" */ = {
+		1E6B53EE30E6D47F00821F4F /* XCRemoteSwiftPackageReference "cheetah" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/cheetah";
 			requirement = {
 				kind = exactVersion;
-				version = 4.0.3;
+				version = 5.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -755,35 +744,27 @@
 			package = 0773680A2FFEBD7100C6EE61 /* XCRemoteSwiftPackageReference "cheetah" */;
 			productName = Cheetah;
 		};
-		0789F18C2FE5EAD3006EEA53 /* Cheetah */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Cheetah;
-		};
 		07B4E8452FB39288005F31B0 /* Cheetah */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = Cheetah;
-		};
-		07B4E84E2FB39EE5005F31B0 /* Cheetah */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 07B4E84D2FB39EE5005F31B0 /* XCRemoteSwiftPackageReference "cheetah" */;
 			productName = Cheetah;
 		};
 		07B9F3032FFDC19300E23A27 /* Cheetah */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Cheetah;
 		};
-		1E6B53E530E5D5B100821F4F /* Cheetah */ = {
+		1E6B53EF30E6D47F00821F4F /* Cheetah */ = {
 			isa = XCSwiftPackageProductDependency;
+			package = 1E6B53EE30E6D47F00821F4F /* XCRemoteSwiftPackageReference "cheetah" */;
 			productName = Cheetah;
 		};
-		1E6B53E730E5D5CA00821F4F /* Cheetah */ = {
+		1E6B53F130E6D48500821F4F /* Cheetah */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 1E6B53E430E5D5B100821F4F /* XCLocalSwiftPackageReference "../../../../cheetah" */;
+			package = 1E6B53EE30E6D47F00821F4F /* XCRemoteSwiftPackageReference "cheetah" */;
 			productName = Cheetah;
 		};
-		1E6B53E930E5D5CE00821F4F /* Cheetah */ = {
+		1E6B53F330E6D48900821F4F /* Cheetah */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 1E6B53E430E5D5B100821F4F /* XCLocalSwiftPackageReference "../../../../cheetah" */;
+			package = 1E6B53EE30E6D47F00821F4F /* XCRemoteSwiftPackageReference "cheetah" */;
 			productName = Cheetah;
 		};
 		5A1C386C2EE8DA7900FEF522 /* Cheetah */ = {
