@@ -16,7 +16,6 @@ sourceSets {
 
 dependencies {
     implementation 'ai.picovoice:cheetah-java:5.0.0'
-    implementation name: 'Cheetah'
     implementation 'commons-cli:commons-cli:1.4'
 }
 
